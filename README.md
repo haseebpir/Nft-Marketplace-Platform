@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🖼️ NFT Hub — Web3 NFT Marketplace Platform
+# NFT Hub: Web3 NFT Marketplace Platform
 
 ### Buy, sell, and mint NFTs in a fast, beautifully designed Web3 marketplace.
 
@@ -16,28 +16,28 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
-**NFT Hub** is a Web3 NFT marketplace platform designed and built for creators, collectors, and traders. It combines a polished, easy-to-use interface with secure blockchain functionality — making NFT trading feel as simple as any modern e-commerce experience.
-
----
-
-## 💼 Why Users (and Clients) Love This
-
-- 🖼️ **Browse & Discover NFTs** — Clean, gallery-style browsing across collections and creators
-- 🔨 **Mint With Ease** — Creators can mint new NFTs without needing to write code
-- 💰 **Buy, Sell & Auction** — Fixed-price listings and live auctions in one platform
-- 👛 **Seamless Wallet Connect** — Simple, secure connection with popular Web3 wallets
-- 🎨 **Creator Profiles & Royalties** — Ongoing royalty payouts for original creators on resale
-- 📊 **Collection Analytics** — Price history, rarity, and trend insights for every collection
-- 🔐 **Secure On-Chain Transactions** — Transparent, verifiable transactions on the blockchain
-- ⚡ **Real-Time Bidding** — Live auction updates without needing to refresh
-- 🌐 **Multi-Chain Ready** — Built to support multiple blockchain networks
-- 🎯 **Modern, Trust-Building UI** — Clean design that makes Web3 approachable for newcomers
+**NFT Hub** is a Web3 NFT marketplace platform designed and built for creators, collectors, and traders. It combines a polished, easy-to-use interface with secure blockchain functionality: making NFT trading feel as simple as any modern e-commerce experience.
 
 ---
 
-## 🧱 How It Works
+## Why Users (and Clients) Love This
+
+- **Browse & Discover NFTs**: Clean, gallery-style browsing across collections and creators
+- **Mint With Ease**: Creators can mint new NFTs without needing to write code
+- **Buy, Sell & Auction**: Fixed-price listings and live auctions in one platform
+- **Smooth Wallet Connect**: Simple, secure connection with popular Web3 wallets
+- **Creator Profiles & Royalties**: Ongoing royalty payouts for original creators on resale
+- **Collection Analytics**: Price history, rarity, and trend insights for every collection
+- **Secure On-Chain Transactions**: Transparent, verifiable transactions on the blockchain
+- **Real-Time Bidding**: Live auction updates without needing to refresh
+- **Multi-Chain Ready**: Built to support multiple blockchain networks
+- **Modern, Trust-Building UI**: Clean design that makes Web3 approachable for newcomers
+
+---
+
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -49,18 +49,18 @@
 
 ---
 
-## 🛠️ Design & Tech Stack
+## Design & Tech Stack
 
-**Frontend:** Next.js & React — fast, responsive, SEO-friendly marketplace UI
+**Frontend:** Next.js & React: fast, responsive, SEO-friendly marketplace UI
 **Web3 Integration:** Wallet connect, smart contract interaction & on-chain transactions
-**Design:** Figma — full design system covering marketplace, profiles, and checkout flows
+**Design:** Figma: full design system covering marketplace, profiles, and checkout flows
 **Focus:** Making Web3 feel simple, secure, and familiar to everyday users
 
 This combination makes the platform **fast, trustworthy, and easy to use**, even for users new to Web3.
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Web3 & blockchain startups launching an NFT marketplace
 - Digital artists & creator communities
@@ -69,26 +69,26 @@ This combination makes the platform **fast, trustworthy, and easy to use**, even
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
 This project showcases a production-ready Web3 NFT marketplace. If you're looking to design or build your own NFT or blockchain platform, I can take it from concept to fully built product.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
